@@ -13,7 +13,7 @@
 | One-page visual game idea sheet, player action, goal, challenge, replay value, normal gameplay illustration | [Game concept](game-concept.md), [one-page visual sheet](images/formula-zero-one-page-sheet.svg) |
 | Two player profiles, three game comparisons, audience/device | [Players and comparisons](players-and-comparisons.md) |
 | Five must-haves, three later features, two cuts | [Features](features.md) |
-| Three picture panels: opening, normal play, exciting moment | [Storyboard](storyboard.md), with [panel 1](images/storyboard-01-opening.svg), [panel 2](images/storyboard-02-raceplay.svg), [panel 3](images/storyboard-03-missile-dodge.svg) |
+| Three picture panels: opening, normal play, exciting moment | [Storyboard and timed animation plan](storyboard.md), [combined picture strip](images/storyboard-strip.svg), plus [panel 1](images/storyboard-01-opening.svg), [panel 2](images/storyboard-02-raceplay.svg), [panel 3](images/storyboard-03-missile-dodge.svg) |
 | Eight studio jobs and at least twelve tasks in four stages | [Team and production board](team-and-production.md) |
 | Three weak spots, one selected improvement, and why it was changed | [Plan review](plan-review.md) |
 
