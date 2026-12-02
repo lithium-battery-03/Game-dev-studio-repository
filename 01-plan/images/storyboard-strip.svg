@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="760" viewBox="0 0 1800 760" role="img" aria-labelledby="title desc">
+<title id="title">Formula Zero — connected three-panel storyboard strip</title>
+<desc id="desc">Three connected storyboard pictures: race start, collecting a missile pickup during normal play, and dodging an incoming attack to overtake a rival.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#253545"/><stop offset="1" stop-color="#8799a1"/></linearGradient>
+ <linearGradient id="road" x2="0" y2="1"><stop stop-color="#5a626a"/><stop offset="1" stop-color="#191d22"/></linearGradient>
+ <linearGradient id="red" x2="0" y2="1"><stop stop-color="#ff5656"/><stop offset="1" stop-color="#a90d20"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1800" height="760" rx="28" fill="#14181e"/>
+<g font-family="Arial,sans-serif">
+<!-- Panel 1 -->
+<g transform="translate(25 25)">
+ <rect width="560" height="710" rx="20" fill="#222a33" stroke="#fff" stroke-opacity=".5" stroke-width="3"/>
+ <rect x="0" y="0" width="560" height="420" rx="18" fill="url(#sky)"/>
+ <path d="M0 190H560V420H0Z" fill="#292f36"/>
+ <path d="M0 285H560V420H0Z" fill="url(#road)"/>
+ <path d="M0 355H560" stroke="#eee" stroke-width="6" stroke-dasharray="30 20"/>
+ <rect x="175" y="65" width="210" height="66" rx="9" fill="#10151b" stroke="#eee" stroke-width="4"/>
+ <g fill="#35dd8e"><circle cx="220" cy="98" r="17"/><circle cx="280" cy="98" r="17"/><circle cx="340" cy="98" r="17"/></g>
+ <text x="280" y="48" fill="#fff" font-size="22" text-anchor="middle" font-weight="bold">GO!</text>
+ <g transform="translate(90 245) scale(.75)"><path d="M0 60L40 18H225L275 60 255 98H20Z" fill="url(#red)" stroke="#0b0d10" stroke-width="8"/><path d="M80 18L105 -8H185L215 18Z" fill="#17202a" stroke="#fff" stroke-width="4"/><circle cx="58" cy="98" r="24" fill="#050607"/><circle cx="225" cy="98" r="24" fill="#050607"/></g>
+ <g transform="translate(335 260) scale(.55)"><path d="M0 60L40 18H225L275 60 255 98H20Z" fill="#1769aa" stroke="#0b0d10" stroke-width="8"/><circle cx="58" cy="98" r="24" fill="#050607"/><circle cx="225" cy="98" r="24" fill="#050607"/></g>
+ <rect x="0" y="420" width="560" height="290" rx="0" fill="#fff"/>
+ <rect x="0" y="420" width="560" height="64" fill="#d62828"/>
+ <text x="28" y="462" fill="#fff" font-size="30" font-weight="bold">1. OPENING — LIGHTS OUT</text>
+ <text x="28" y="530" fill="#17191d" font-size="22" font-weight="bold">ACTION</text><text x="28" y="560" fill="#17191d" font-size="21">The grid launches at green.</text>
+ <text x="28" y="603" fill="#17191d" font-size="22" font-weight="bold">CHOICE</text><text x="28" y="633" fill="#17191d" font-size="21">Fast start or clean racing line?</text>
+ <text x="28" y="676" fill="#17191d" font-size="22" font-weight="bold">RESULT</text><text x="125" y="676" fill="#17191d" font-size="21">Gain a place or risk contact.</text>
+</g>
+<!-- Panel 2 -->
+<g transform="translate(620 25)">
+ <rect width="560" height="710" rx="20" fill="#222a33" stroke="#fff" stroke-opacity=".5" stroke-width="3"/>
+ <rect width="560" height="420" rx="18" fill="url(#sky)"/>
+ <path d="M0 185H560V420H0Z" fill="#252d35"/>
+ <path d="M0 265L560 225V420H0Z" fill="url(#road)"/>
+ <path d="M0 332Q280 270 560 325" fill="none" stroke="#eee" stroke-width="6" stroke-dasharray="30 20"/>
+ <g transform="translate(345 210) scale(.48)"><path d="M0 60L40 18H225L275 60 255 98H20Z" fill="#1769aa" stroke="#0b0d10" stroke-width="8"/><circle cx="58" cy="98" r="24" fill="#050607"/><circle cx="225" cy="98" r="24" fill="#050607"/></g>
+ <g transform="translate(315 145)" filter="url(#glow)"><circle r="43" fill="#ffcf42" opacity=".25"/><path d="M-31 0L22 -14 42 0 22 14Z" fill="#ffd44d" stroke="#15191d" stroke-width="5"/><path d="M-31 0L-48 -13 -48 13Z" fill="#d62828"/></g>
+ <g transform="translate(100 270) scale(.95)"><path d="M0 60L40 18H225L275 60 255 98H20Z" fill="url(#red)" stroke="#0b0d10" stroke-width="8"/><path d="M80 18L105 -8H185L215 18Z" fill="#17202a" stroke="#fff" stroke-width="4"/><circle cx="58" cy="98" r="24" fill="#050607"/><circle cx="225" cy="98" r="24" fill="#050607"/></g>
+ <rect x="20" y="25" width="230" height="48" rx="9" fill="#111820"/><text x="35" y="57" fill="#fff" font-size="20" font-weight="bold">POSITION 2 / 6</text>
+ <rect x="0" y="420" width="560" height="290" fill="#fff"/>
+ <rect x="0" y="420" width="560" height="64" fill="#d62828"/>
+ <text x="28" y="462" fill="#fff" font-size="30" font-weight="bold">2. NORMAL PLAY — PICKUP</text>
+ <text x="28" y="530" fill="#17191d" font-size="22" font-weight="bold">ACTION</text><text x="28" y="560" fill="#17191d" font-size="21">Red car approaches missile pickup.</text>
+ <text x="28" y="603" fill="#17191d" font-size="22" font-weight="bold">CHOICE</text><text x="28" y="633" fill="#17191d" font-size="21">Fire now or save it for later?</text>
+ <text x="28" y="676" fill="#17191d" font-size="22" font-weight="bold">RESULT</text><text x="125" y="676" fill="#17191d" font-size="21">Pickup adds a tactical option.</text>
+</g>
+<!-- Panel 3 -->
+<g transform="translate(1215 25)">
+ <rect width="560" height="710" rx="20" fill="#222a33" stroke="#fff" stroke-opacity=".5" stroke-width="3"/>
+ <rect width="560" height="420" rx="18" fill="url(#sky)"/>
+ <path d="M0 190H560V420H0Z" fill="#252d35"/>
+ <path d="M0 275L560 225V420H0Z" fill="url(#road)"/>
+ <path d="M0 345L560 300" stroke="#eee" stroke-width="6" stroke-dasharray="30 20"/>
+ <g transform="translate(360 235) scale(.48)"><path d="M0 60L40 18H225L275 60 255 98H20Z" fill="#1769aa" stroke="#0b0d10" stroke-width="8"/><circle cx="58" cy="98" r="24" fill="#050607"/><circle cx="225" cy="98" r="24" fill="#050607"/></g>
+ <g transform="translate(430 160)" filter="url(#glow)"><path d="M0 -65L23 -25 70 -38 42 0 76 35 22 28 0 77 -20 28 -70 42 -42 0 -75 -35 -22 -27Z" fill="#ffb634" stroke="#fff0b5" stroke-width="5"/></g>
+ <rect x="310" y="42" width="220" height="48" rx="9" fill="#d62828" stroke="#fff" stroke-width="2"/><text x="420" y="74" fill="#fff" font-size="20" text-anchor="middle" font-weight="bold">INCOMING!</text>
+ <g transform="translate(78 285) rotate(-8) scale(1.05)"><path d="M0 60L40 18H225L275 60 255 98H20Z" fill="url(#red)" stroke="#0b0d10" stroke-width="8"/><path d="M80 18L105 -8H185L215 18Z" fill="#17202a" stroke="#fff" stroke-width="4"/><circle cx="58" cy="98" r="24" fill="#050607"/><circle cx="225" cy="98" r="24" fill="#050607"/></g>
+ <path d="M55 215Q200 120 335 215" fill="none" stroke="#62dcff" stroke-width="8" filter="url(#glow)"/>
+ <rect x="20" y="25" width="230" height="48" rx="9" fill="#111820"/><text x="35" y="57" fill="#fff" font-size="20" font-weight="bold">POSITION 1 / 6</text>
+ <rect x="0" y="420" width="560" height="290" fill="#fff"/>
+ <rect x="0" y="420" width="560" height="64" fill="#d62828"/>
+ <text x="28" y="462" fill="#fff" font-size="30" font-weight="bold">3. EXCITING — DODGE!</text>
+ <text x="28" y="530" fill="#17191d" font-size="22" font-weight="bold">ACTION</text><text x="28" y="560" fill="#17191d" font-size="21">Incoming missile; red car dodges.</text>
+ <text x="28" y="603" fill="#17191d" font-size="22" font-weight="bold">CHOICE</text><text x="28" y="633" fill="#17191d" font-size="21">Dodge left or brake and lose place?</text>
+ <text x="28" y="676" fill="#17191d" font-size="22" font-weight="bold">RESULT</text><text x="125" y="676" fill="#17191d" font-size="21">Avoid blast and overtake rival.</text>
+</g>
+</g></svg>
