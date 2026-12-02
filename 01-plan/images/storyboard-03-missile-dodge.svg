@@ -1,33 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
-<title id="t">Panel 3 — Dodge and overtake</title><desc id="d">Original Formula Zero storyboard illustration in red, black, white, and blue.</desc>
-<defs>
- <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#202936"/><stop offset="1" stop-color="#65717b"/></linearGradient>
- <linearGradient id="track" x2="0" y2="1"><stop stop-color="#555b61"/><stop offset="1" stop-color="#17191d"/></linearGradient>
- <linearGradient id="red" x2="0" y2="1"><stop stop-color="#ff5555"/><stop offset="1" stop-color="#a80e1d"/></linearGradient>
- <filter id="glow"><feGaussianBlur stdDeviation="12" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-</defs>
+<title id="t">Formula Zero storyboard panel 3 — missile dodge and overtake</title><desc id="d">Dynamic low chase shot of the red player car dodging left. A warning marker and stylized flash behind the blue rival show the attack was avoided; the player gains first position.</desc>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#1b2a39"/><stop offset="1" stop-color="#738a92"/></linearGradient><linearGradient id="road" x2="0" y2="1"><stop stop-color="#555c64"/><stop offset="1" stop-color="#171a1e"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="15" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
 <rect width="1200" height="675" fill="url(#sky)"/>
-<path d="M0 250 L1200 230 L1200 310 L0 330Z" fill="#252a30"/>
-<path d="M0 350 L1200 320 L1200 675 L0 675Z" fill="url(#track)"/>
-<path d="M0 460 L1200 420" stroke="#e6e6e6" stroke-width="9" stroke-dasharray="65 45" opacity=".8"/>
-<path d="M0 600 L1200 540" stroke="#d62828" stroke-width="12" opacity=".9"/>
-<g fill="#e8e8e8" opacity=".85"><path d="M0 220h1200v18H0z"/><path d="M60 160h1080v55H60z" fill="#15181c"/></g>
-<g fill="#d62828"><path d="M90 175h140v12H90z"/><path d="M970 175h140v12H970z"/></g>
-<g transform="translate(180 390)">
- <path d="M0 70 L45 20 L245 20 L305 70 L280 110 L35 110Z" fill="url(#red)" stroke="#111" stroke-width="9"/>
- <path d="M75 20 L105 -10 L205 -10 L235 20Z" fill="#161a20" stroke="#ddd" stroke-width="5"/>
- <path d="M10 75h285" stroke="#fff" stroke-width="7"/><circle cx="65" cy="110" r="28" fill="#08090b"/><circle cx="250" cy="110" r="28" fill="#08090b"/>
- <path d="M130 30h70l-15 18h-65z" fill="#f5f5f5"/>
-</g>
-<g transform="translate(640 330)">
- <path d="M0 70 L45 20 L245 20 L305 70 L280 110 L35 110Z" fill="#1769aa" stroke="#111" stroke-width="9"/>
- <path d="M75 20 L105 -10 L205 -10 L235 20Z" fill="#161a20" stroke="#ddd" stroke-width="5"/>
- <circle cx="65" cy="110" r="28" fill="#08090b"/><circle cx="250" cy="110" r="28" fill="#08090b"/>
-</g>
-<g transform="translate(760 245)" filter="url(#glow)"><path d="M0 0 L80 -20 L115 0 L80 20Z" fill="#ffd34d"/><path d="M-35 -35 L-10 0 L-35 35" fill="none" stroke="#d62828" stroke-width="18"/><circle cx="55" cy="0" r="85" fill="none" stroke="#ff9a35" stroke-width="18" opacity=".85"/></g><path d="M400 360 Q500 280 620 290" stroke="#d62828" stroke-width="15" fill="none" stroke-dasharray="22 14"/>
-<rect x="28" y="28" width="1144" height="619" rx="20" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="4"/>
-<rect x="35" y="555" width="1130" height="85" rx="12" fill="#11151b" opacity=".88"/>
-<text x="65" y="610" fill="#fff" font-family="Arial,sans-serif" font-size="38" font-weight="700">PANEL 3 — DODGE AND OVERTAKE</text>
-<text x="1130" y="610" fill="#d62828" font-family="Arial,sans-serif" font-size="28" font-weight="700" text-anchor="end">FORMULA ZERO</text>
+<path d="M0 265L1200 205 1200 675H0Z" fill="url(#road)"/>
+<path d="M0 440L1200 340" stroke="#fff" stroke-width="8" stroke-dasharray="55 36" opacity=".7"/>
+<path d="M0 570L1200 465" stroke="#d62828" stroke-width="12"/>
+<!-- motion streaks show left dodge -->
+<g stroke="#d62828" stroke-width="9" stroke-linecap="round" opacity=".9"><path d="M70 300L300 340"/><path d="M100 350L330 375"/><path d="M55 400L250 415"/></g>
+<!-- rival behind, at risk -->
+<g transform="translate(760 330) scale(.52)"><path d="M0 75L55 22H255L315 75 290 115H25Z" fill="#1769aa" stroke="#101318" stroke-width="11"/><path d="M95 22L125 -10H210L245 22Z" fill="#151d27" stroke="#ddd" stroke-width="5"/><circle cx="70" cy="116" r="30" fill="#080a0c"/><circle cx="255" cy="116" r="30" fill="#080a0c"/></g>
+<!-- stylized burst behind rival -->
+<g transform="translate(900 275)" filter="url(#glow)"><path d="M0 -92L24 -32 82 -55 48 0 102 34 35 40 25 105 -8 48 -68 76 -42 18 -100 -18 -35 -28Z" fill="#ffb333" stroke="#fff0a8" stroke-width="6"/><circle cx="0" cy="0" r="38" fill="#fff0a8"/></g>
+<!-- missile warning -->
+<rect x="820" y="105" width="280" height="58" rx="12" fill="#d62828" stroke="#fff" stroke-width="3"/><text x="960" y="143" text-anchor="middle" fill="#fff" font-family="Arial" font-size="27" font-weight="bold">INCOMING!</text>
+<path d="M850 170L790 260" stroke="#ffcf42" stroke-width="9" stroke-dasharray="14 10"/>
+<!-- same red player car larger and shifted left in dodge -->
+<g transform="translate(230 400) rotate(-8 180 100) scale(1.23)"><path d="M0 75L55 22H255L315 75 290 115H25Z" fill="#d62828" stroke="#101318" stroke-width="10"/><path d="M95 22L125 -10H210L245 22Z" fill="#151d27" stroke="#ddd" stroke-width="5"/><circle cx="70" cy="116" r="30" fill="#080a0c" stroke="#777" stroke-width="4"/><circle cx="255" cy="116" r="30" fill="#080a0c" stroke="#777" stroke-width="4"/><path d="M20 78H300" stroke="#fff" stroke-width="7"/></g>
+<!-- shield cue -->
+<path d="M195 360Q335 280 490 360Q530 435 465 520Q335 590 210 520Q150 440 195 360Z" fill="none" stroke="#61d8ff" stroke-width="9" opacity=".85" filter="url(#glow)"/>
+<rect x="55" y="45" width="250" height="68" rx="12" fill="#111820" opacity=".92"/><text x="78" y="73" fill="#fff" font-family="Arial" font-size="18" font-weight="bold">POSITION 1 / 6</text><text x="78" y="98" fill="#71dcff" font-family="Arial" font-size="17">DODGE SUCCESSFUL</text>
+<rect x="30" y="555" width="1140" height="90" rx="12" fill="#10141a" opacity=".94"/><text x="62" y="594" fill="#fff" font-family="Arial" font-size="32" font-weight="bold">3 — EXCITING MOMENT: DODGE + OVERTAKE</text><text x="62" y="625" fill="#cbd4dc" font-family="Arial" font-size="20">LOW CHASE SHOT • LEFT DODGE • FLASH + POSITION UPDATE</text><text x="1135" y="610" fill="#e83b43" font-family="Arial" font-size="25" text-anchor="end" font-weight="bold">0:07–0:10</text>
+<rect x="20" y="20" width="1160" height="635" rx="18" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="3"/>
 </svg>
