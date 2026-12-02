@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<title>V.L. Illustrations original VL studio mark</title>
+<rect width="900" height="520" rx="38" fill="#17191d"/>
+<path d="M85 100 L225 100 L340 350 L455 100 L600 100 L365 430 L295 430Z" fill="#d62828" stroke="#f2f2f2" stroke-width="10" stroke-linejoin="round"/>
+<path d="M430 100 L570 100 L465 285 L755 285 L755 420 L230 420 L305 285 L390 285Z" fill="#f2f2f2" stroke="#17191d" stroke-width="18" stroke-linejoin="round"/>
+<path d="M65 455 Q420 500 820 405" fill="none" stroke="#d62828" stroke-width="15" stroke-linecap="round"/>
+<path d="M80 470 L210 470 M95 490 L180 490" stroke="#f2f2f2" stroke-width="7" stroke-linecap="round"/>
+<g fill="#d62828"><path d="M690 85h36v36h-36z"/><path d="M734 85h36v36h-36z" opacity=".65"/><path d="M778 85h36v36h-36z" opacity=".35"/></g>
+</svg>
