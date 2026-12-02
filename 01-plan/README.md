@@ -9,12 +9,13 @@
 
 | Rubric requirement | Evidence |
 |---|---|
-| Studio + game sheet, slogan, logo | [Studio identity](studio-identity.md), [one-page game concept](game-concept.md), [VL logo](images/vl-mark.svg) |
-| Two player profiles, three comparisons, audience/device | [Players and comparisons](players-and-comparisons.md) |
-| Five must-haves, three later, two cuts | [Features](features.md) |
+| Three studio identity directions, chosen/refined identity, slogan, and logo | [Studio identity](studio-identity.md), [VL logo](images/vl-mark.svg) |
+| One-page visual game idea sheet, player action, goal, challenge, replay value, normal gameplay illustration | [Game concept](game-concept.md), [one-page visual sheet](images/formula-zero-one-page-sheet.svg) |
+| Two player profiles, three game comparisons, audience/device | [Players and comparisons](players-and-comparisons.md) |
+| Five must-haves, three later features, two cuts | [Features](features.md) |
 | Three picture panels: opening, normal play, exciting moment | [Storyboard](storyboard.md), with [panel 1](images/storyboard-01-opening.svg), [panel 2](images/storyboard-02-raceplay.svg), [panel 3](images/storyboard-03-missile-dodge.svg) |
-| Eight jobs and twelve tasks in four stages | [Team and production board](team-and-production.md) |
-| One weak part improved and why | [Plan review](plan-review.md) |
+| Eight studio jobs and at least twelve tasks in four stages | [Team and production board](team-and-production.md) |
+| Three weak spots, one selected improvement, and why it was changed | [Plan review](plan-review.md) |
 
 ## Design summary
 
