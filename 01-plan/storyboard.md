@@ -1,6 +1,6 @@
 # Formula Zero — three-moment animation storyboard
 
-This is a **storyboard**, not a finished video. It is a sequence of planned still images that tells an animator what to show, in what order, and how the player should understand the action. The three illustrated panels form one continuous **10-second race sequence**.
+This is a **storyboard**, not a finished video. It is a sequence of planned still images that tells an animator what to show, in what order, and how the player should understand the action. The three illustrated panels form one continuous **10-second race sequence**.\n\n![Connected three-panel storyboard strip](images/storyboard-strip.svg)
 
 [Open panel 1 — the start](images/storyboard-01-opening.svg) · [Open panel 2 — normal play](images/storyboard-02-raceplay.svg) · [Open panel 3 — dodge and overtake](images/storyboard-03-missile-dodge.svg)
 
