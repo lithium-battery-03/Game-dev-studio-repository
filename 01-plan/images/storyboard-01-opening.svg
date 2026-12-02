@@ -1,33 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
-<title id="t">Panel 1 — Lights out</title><desc id="d">Original Formula Zero storyboard illustration in red, black, white, and blue.</desc>
-<defs>
- <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#202936"/><stop offset="1" stop-color="#65717b"/></linearGradient>
- <linearGradient id="track" x2="0" y2="1"><stop stop-color="#555b61"/><stop offset="1" stop-color="#17191d"/></linearGradient>
- <linearGradient id="red" x2="0" y2="1"><stop stop-color="#ff5555"/><stop offset="1" stop-color="#a80e1d"/></linearGradient>
- <filter id="glow"><feGaussianBlur stdDeviation="12" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-</defs>
+<title id="t">Formula Zero storyboard panel 1 — race start</title><desc id="d">Wide establishing view of the start grid. The red player car is lined up with blue rivals beneath a start gantry. Signal lights turn green as the race begins.</desc>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#172333"/><stop offset="1" stop-color="#607783"/></linearGradient><linearGradient id="track" x2="0" y2="1"><stop stop-color="#545b63"/><stop offset="1" stop-color="#202329"/></linearGradient></defs>
 <rect width="1200" height="675" fill="url(#sky)"/>
-<path d="M0 250 L1200 230 L1200 310 L0 330Z" fill="#252a30"/>
-<path d="M0 350 L1200 320 L1200 675 L0 675Z" fill="url(#track)"/>
-<path d="M0 460 L1200 420" stroke="#e6e6e6" stroke-width="9" stroke-dasharray="65 45" opacity=".8"/>
-<path d="M0 600 L1200 540" stroke="#d62828" stroke-width="12" opacity=".9"/>
-<g fill="#e8e8e8" opacity=".85"><path d="M0 220h1200v18H0z"/><path d="M60 160h1080v55H60z" fill="#15181c"/></g>
-<g fill="#d62828"><path d="M90 175h140v12H90z"/><path d="M970 175h140v12H970z"/></g>
-<g transform="translate(180 390)">
- <path d="M0 70 L45 20 L245 20 L305 70 L280 110 L35 110Z" fill="url(#red)" stroke="#111" stroke-width="9"/>
- <path d="M75 20 L105 -10 L205 -10 L235 20Z" fill="#161a20" stroke="#ddd" stroke-width="5"/>
- <path d="M10 75h285" stroke="#fff" stroke-width="7"/><circle cx="65" cy="110" r="28" fill="#08090b"/><circle cx="250" cy="110" r="28" fill="#08090b"/>
- <path d="M130 30h70l-15 18h-65z" fill="#f5f5f5"/>
-</g>
-<g transform="translate(640 330)">
- <path d="M0 70 L45 20 L245 20 L305 70 L280 110 L35 110Z" fill="#1769aa" stroke="#111" stroke-width="9"/>
- <path d="M75 20 L105 -10 L205 -10 L235 20Z" fill="#161a20" stroke="#ddd" stroke-width="5"/>
- <circle cx="65" cy="110" r="28" fill="#08090b"/><circle cx="250" cy="110" r="28" fill="#08090b"/>
-</g>
-<g fill="#fff" opacity=".9"><circle cx="570" cy="260" r="18"/><circle cx="620" cy="260" r="18"/><circle cx="670" cy="260" r="18"/></g><path d="M560 260h120" stroke="#d62828" stroke-width="22" filter="url(#glow)"/>
-<rect x="28" y="28" width="1144" height="619" rx="20" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="4"/>
-<rect x="35" y="555" width="1130" height="85" rx="12" fill="#11151b" opacity=".88"/>
-<text x="65" y="610" fill="#fff" font-family="Arial,sans-serif" font-size="38" font-weight="700">PANEL 1 — LIGHTS OUT</text>
-<text x="1130" y="610" fill="#d62828" font-family="Arial,sans-serif" font-size="28" font-weight="700" text-anchor="end">FORMULA ZERO</text>
+<path d="M0 225L1200 225 1200 345 0 345Z" fill="#242b33"/>
+<g fill="#111820"><path d="M0 175H1200V230H0Z"/><path d="M0 135H1200V160H0Z"/></g>
+<g fill="#d62828"><path d="M30 160H240V172H30Z"/><path d="M950 160H1170V172H950Z"/></g>
+<path d="M0 365L1200 365 1200 675H0Z" fill="url(#track)"/>
+<path d="M0 485L1200 485" stroke="#f0f0f0" stroke-width="7" stroke-dasharray="55 45" opacity=".8"/>
+<path d="M0 590L1200 590" stroke="#d62828" stroke-width="9"/>
+<g transform="translate(480 110)"><rect x="0" y="0" width="240" height="92" rx="10" fill="#11151b" stroke="#dfe5e9" stroke-width="5"/><g fill="#39d98a"><circle cx="48" cy="46" r="24"/><circle cx="120" cy="46" r="24"/><circle cx="192" cy="46" r="24"/></g><text x="120" y="-15" fill="#fff" font-family="Arial" font-size="24" text-anchor="middle" font-weight="bold">GO!</text></g>
+<g transform="translate(180 385) scale(.9)"><path d="M0 75L55 22H255L315 75 290 115H25Z" fill="#d62828" stroke="#101318" stroke-width="9"/><path d="M95 22L125 -10H210L245 22Z" fill="#151d27" stroke="#ddd" stroke-width="5"/><circle cx="70" cy="116" r="29" fill="#080a0c"/><circle cx="255" cy="116" r="29" fill="#080a0c"/><path d="M20 78H300" stroke="#fff" stroke-width="7"/></g>
+<g transform="translate(610 405) scale(.72)"><path d="M0 75L55 22H255L315 75 290 115H25Z" fill="#1769aa" stroke="#101318" stroke-width="9"/><path d="M95 22L125 -10H210L245 22Z" fill="#151d27" stroke="#ddd" stroke-width="5"/><circle cx="70" cy="116" r="29" fill="#080a0c"/><circle cx="255" cy="116" r="29" fill="#080a0c"/></g>
+<g transform="translate(885 415) scale(.64)"><path d="M0 75L55 22H255L315 75 290 115H25Z" fill="#aeb6be" stroke="#101318" stroke-width="9"/><path d="M95 22L125 -10H210L245 22Z" fill="#151d27" stroke="#ddd" stroke-width="5"/><circle cx="70" cy="116" r="29" fill="#080a0c"/><circle cx="255" cy="116" r="29" fill="#080a0c"/></g>
+<g stroke="#fff" stroke-width="5" opacity=".8"><path d="M70 250H1130"/><path d="M130 250V295M1070 250V295"/></g>
+<rect x="30" y="555" width="1140" height="90" rx="12" fill="#10141a" opacity=".94"/><text x="62" y="594" fill="#fff" font-family="Arial" font-size="32" font-weight="bold">1 — OPENING: LIGHTS OUT</text><text x="62" y="625" fill="#cbd4dc" font-family="Arial" font-size="20">WIDE GRID SHOT • RED PLAYER CAR • GREEN START SIGNAL</text><text x="1135" y="610" fill="#e83b43" font-family="Arial" font-size="25" text-anchor="end" font-weight="bold">0:00–0:03</text>
+<rect x="20" y="20" width="1160" height="635" rx="18" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="3"/>
 </svg>
