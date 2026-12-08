@@ -158,6 +158,9 @@ def draw_track_art(out, kind):
         draw_car(d,790,670,1.55,RED,"04")
         text(d,(70,70),"APEX NIGHT CIRCUIT",48,WHITE)
         text(d,(72,132),"STARTER TRACK CONCEPT",22,CYAN)
+    elif kind=="garage":
+        text(d,(70,750),"MENU / DRIVER STAGING BACKDROP",24,CYAN)
+        draw_car(d,790,670,1.35,RED,"04")
     else:
         text(d,(70,70),"COASTLINE GP",48,WHITE)
         text(d,(72,132),"FUTURE TRACK CONCEPT",22,AMBER)
@@ -265,6 +268,13 @@ def create_screen(kind,out):
         panel(d,(110,635,620,710),fill="#1A2A3C",outline="#667A8E",radius=14)
         text(d,(365,672),"GARAGE     OPTIONS",22,WHITE,anchor="mm")
         text(d,(110,770),"ENTER / A  SELECT     ESC / B  BACK",18,SILVER)
+        panel(d,(900,145,1490,355),fill="#07111D",outline="#40546A",radius=20,width=3)
+        text(d,(940,175),"SEASON PROGRESS",26,CYAN)
+        d.rounded_rectangle((940,230,1445,258),radius=12,fill="#283746")
+        d.rounded_rectangle((940,230,1142,258),radius=12,fill=RED)
+        text(d,(940,285),"4 / 10 EVENTS COMPLETE",18,WHITE)
+        text(d,(940,320),"PERSONAL BEST  1:34.22",18,SILVER)
+        draw_car(d,1190,665,1.2,RED,"04")
     else:
         draw_car(d,790,690,1.55,RED,"04")
         draw_car(d,1030,570,1.0,BLUE,"18")
@@ -413,7 +423,10 @@ def pdf_store(out_pdf, ad_path, thumb_path, icon_path):
     p.setFillColor(HexColor(RED)); p.setFont("Helvetica-Bold",12); p.drawString(34,575,"V.L. ILLUSTRATIONS  /  FICTIONAL GAME STORE LISTING")
     p.setFillColor(HexColor(WHITE)); p.setFont("Helvetica-Bold",34); p.drawString(34,528,"FORMULA ZERO")
     p.setFillColor(HexColor(SILVER)); p.setFont("Helvetica",14); p.drawString(36,504,"Speed is only half the battle.")
-    p.drawImage(str(ad_path),34,250,width=455,height=230,preserveAspectRatio=True,anchor="c",mask="auto")
+    p.setFillColor(HexColor(WHITE)); p.setFont("Helvetica",9.5)
+    p.drawString(36,484,"All-ages arcade circuit racing with tactical missiles and defensive gadgets.")
+    p.drawString(36,468,"Collect, choose your moment, dodge incoming attacks, and race to the finish.")
+    p.drawImage(str(ad_path),34,225,width=455,height=230,preserveAspectRatio=True,anchor="c",mask="auto")
     p.drawImage(str(thumb_path),510,390,width=245,height=138,preserveAspectRatio=True,anchor="c",mask="auto")
     p.setFillColor(HexColor(CYAN)); p.setFont("Helvetica-Bold",12); p.drawString(512,370,"40-SECOND CONCEPT VIDEO")
     p.setFillColor(HexColor(WHITE)); p.setFont("Helvetica-Bold",17); p.drawString(512,330,"WHY PLAY")
@@ -472,7 +485,7 @@ def pdf_press(out_pdf, logo_path, ad_path, driver_path, item_path):
 def make_store_html(path):
     html="""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Formula Zero — Concept Store Page</title>
 <style>body{margin:0;background:#0b121c;color:#f3f5f7;font:16px/1.5 Arial,sans-serif}main{max-width:1100px;margin:auto;padding:32px}h1{font-size:58px;line-height:1;margin:8px 0;color:#f0443e}h2{margin:0 0 12px}.muted{color:#b7c2ce}.hero{width:100%;border-radius:16px}.cols{display:grid;grid-template-columns:2fr 1fr;gap:24px;margin:24px 0}.card{background:#121d2b;border:1px solid #314154;border-radius:14px;padding:20px}.thumb{width:100%;border-radius:10px}.tag{color:#54d9e8;font-weight:bold}video{width:100%;border-radius:12px;background:#000}footer{color:#8392a3;font-size:13px;margin-top:28px}@media(max-width:700px){.cols{grid-template-columns:1fr}}</style></head><body><main>
-<p class="tag">V.L. ILLUSTRATIONS · CONCEPT STORE LISTING</p><h1>FORMULA ZERO</h1><p class="muted">Speed is only half the battle.</p>
+<p class="tag">V.L. ILLUSTRATIONS · CONCEPT STORE LISTING</p><h1>FORMULA ZERO</h1><p class="muted">Speed is only half the battle.</p><p>Formula Zero is an all-ages arcade racer. Race short circuits, collect limited-use gadgets, then choose when to attack, dodge, or save an item. Driving skill stays at the center.</p>
 <img class="hero" src="../art/03-wide-ad.png" alt="Formula Zero wide racing concept art">
 <div class="cols"><section class="card"><h2>40-second concept video</h2><video controls poster="../video/thumbnail-01.png"><source src="../video/gameplay-concept.mp4" type="video/mp4">Your browser does not support MP4 playback.</video><p class="tag">AI GAMEPLAY CONCEPT — NOT A PLAYABLE GAME</p></section>
 <aside class="card"><h2>Why play?</h2><p>Fast circuit racing with responsive arcade handling.</p><p>Tactical missiles and defensive gadgets create exciting choices.</p><p>Clear attack warnings keep driving skill at the center.</p><hr><p><b>Planned device:</b><br>PC and consoles</p><p><b>Genre:</b><br>Arcade racing / vehicle combat</p></aside></div>
