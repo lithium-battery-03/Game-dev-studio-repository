@@ -61,11 +61,14 @@ def vertical_ad():
     draw_text(d, (64, 165), "FORMULA", 105, WHITE)
     draw_text(d, (64, 275), "ZERO", 145, RED)
     draw_text(d, (68, 385), "SPEED IS ONLY HALF THE BATTLE.", 30, SILVER)
-    hero = ImageOps.fit(src, (1000, 650), method=Image.Resampling.LANCZOS, centering=(0.62, 0.5))
+    # Contain the complete wide composition so the title panel and both cars remain visible.
+    hero = ImageOps.contain(src, (1000, 650), method=Image.Resampling.LANCZOS)
     mask = Image.new("L", hero.size, 0)
     md = ImageDraw.Draw(mask)
     md.rounded_rectangle((0, 0, hero.width-1, hero.height-1), radius=26, fill=255)
-    im.paste(hero, (40, 500), mask)
+    hero_x = (w - hero.width) // 2
+    hero_y = 500 + (650 - hero.height) // 2
+    im.paste(hero, (hero_x, hero_y), mask)
     d = ImageDraw.Draw(im)
     round_panel(d, (55, 1200, 1025, 1510), fill="#0A111C", outline="#40546A", radius=26)
     draw_text(d, (100, 1245), "RACE WITH A TACTICAL TWIST", 38, CYAN)
