@@ -232,7 +232,7 @@ def make_style_sheet(out):
     text(d,(70,48),"FORMULA ZERO // VISUAL STYLE SHEET",52,WHITE)
     text(d,(72,118),"SELECTED DIRECTION: APEX MOTORSPORT",28,RED)
     cards=[
-        ("01  APEX MOTORSPORT","SELECTED",["#F0443E","#0B121C","#F3F5F7","#B7C2CE"],"Realistic race silhouettes, bold contrast, sharp lighting."),
+        ("01  APEX MOTORSPORT","SELECTED",["#F0443E","#0B121C","#F3F5F7","#B7C2CE"],"Motorsport silhouettes, contrast, dramatic light."),
         ("02  VELOCITY WORKS","ALTERNATE",["#238BD2","#FF9D3B","#202B38","#F6F4EF"],"Electric blue/orange, playful motion graphics."),
         ("03  ZERO POINT","ALTERNATE",["#11151C","#F3D33D","#7E8A95","#F3F5F7"],"Industrial black/yellow, experimental hazard language.")
     ]
@@ -243,7 +243,13 @@ def make_style_sheet(out):
         text(d,(x+24,262),status,18,RED if i==0 else MUTED)
         for j,c in enumerate(colors):
             d.rounded_rectangle((x+24+j*98,315,x+105+j*98,385),radius=12,fill=c,outline="#D4DCE4",width=2)
-        text(d,(x+24,420),desc,19,SILVER)
+        desc_lines = [
+            ("Motorsport silhouettes,", "contrast, dramatic light."),
+            ("Electric blue/orange,", "playful motion graphics."),
+            ("Industrial black/yellow,", "experimental hazard language.")
+        ][i]
+        text(d,(x+24,414),desc_lines[0],16,SILVER)
+        text(d,(x+24,445),desc_lines[1],16,SILVER)
     text(d,(75,635),"CORE PALETTE",25,WHITE)
     palette=[("RACING RED",RED),("MATTE BLACK",NAVY),("PIT WHITE",WHITE),("SILVER",SILVER),("SIGNAL CYAN",CYAN),("WARNING AMBER",AMBER)]
     for i,(name,c) in enumerate(palette):
@@ -308,7 +314,8 @@ def thumb(title, subtitle, out, variant):
     draw_car(d,1000,445,.9,BLUE,"18")
     d.rounded_rectangle((30,35,690,300),radius=22,fill="#07111D",outline="#536679",width=3)
     text(d,(70,65),"FORMULA ZERO",35,RED)
-    text(d,(70,120),title,56,WHITE)
+    title_size = 44 if len(title) > 18 else 56
+    text(d,(70,120),title,title_size,WHITE)
     text(d,(72,205),subtitle,25,CYAN)
     d.rectangle((0,668,1280,720),fill="#060C14")
     text(d,(35,685),"AI GAMEPLAY CONCEPT — NOT A PLAYABLE GAME",18,WHITE)
