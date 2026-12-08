@@ -1,0 +1,39 @@
+name: Build Studio 02 concept media
+on:
+  push:
+    branches: [studio02-art-and-video]
+    paths:
+      - 'tools/build_studio02.py'
+      - '.github/workflows/build-studio02-media.yml'
+      - '02-art-and-video/**'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install media tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          python -m pip install --upgrade pip
+          python -m pip install pillow numpy reportlab
+      - name: Generate art, mockups, sales PDFs, and MP4
+        run: python tools/build_studio02.py
+      - name: Commit generated deliverables
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add 02-art-and-video
+          if git diff --cached --quiet; then
+            echo "No generated files changed."
+            exit 0
+          fi
+          git commit -m "build: generate Studio 02 art and concept video"
+          git push
