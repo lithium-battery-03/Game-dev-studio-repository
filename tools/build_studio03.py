@@ -60,7 +60,7 @@ def vertical_ad():
     draw_text(d, (64, 76), "V.L. ILLUSTRATIONS", 29, SILVER)
     draw_text(d, (64, 165), "FORMULA", 105, WHITE)
     draw_text(d, (64, 275), "ZERO", 145, RED)
-    draw_text(d, (68, 385), "SPEED IS ONLY HALF THE BATTLE.", 30, SILVER)
+    draw_text(d, (68, 415), "SPEED IS ONLY HALF THE BATTLE.", 30, SILVER)
     # Contain the complete wide composition so the title panel and both cars remain visible.
     hero = ImageOps.contain(src, (1000, 650), method=Image.Resampling.LANCZOS)
     mask = Image.new("L", hero.size, 0)
