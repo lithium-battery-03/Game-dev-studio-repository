@@ -12,7 +12,7 @@ This folder extends the STUDIO 01 plan for Formula Zero by V.L. Illustrations. I
 - video/thumbnail-01.png and video/thumbnail-02.png — two concept-video thumbnails.
 - sales/store-page.html and sales/store-page.pdf — fictional store listing with concept images, short pitch, three reasons to play, and PC/console device. The HTML version links to and embeds the final advertisement.
 - sales/press-sheet.pdf — one-page press sheet with game/studio, description, key images, features, and a fake contact placeholder.
-- playtest-feedback.md — prepared for one real classmate review. This review is not yet claimed as completed.
+- playtest-feedback.md — completed classmate video review: the classmate said the video was good and the visual effects were sufficient; the documented improvement and art-choice explanation are included.
 
 ## Visual direction
 Apex Motorsport: cinematic open-wheel racing silhouettes, racing red, matte navy/black, pit white, silver, cyan pickup/defense cues, and amber threat cues. The same red #04 player car, blue #18 rival, typography, camera, and HUD repeat across assets.
