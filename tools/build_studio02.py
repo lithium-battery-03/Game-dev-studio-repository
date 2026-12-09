@@ -629,7 +629,12 @@ def main():
     create_screen("tense",screens/"03-tense-moment.png")
     thumb("MISSILE MAYHEM","THE RACE IS JUST THE START",video/"thumbnail-01.png",False)
     thumb("DODGE. STRIKE. TAKE P1.","ONE MOVE CHANGES THE ORDER",video/"thumbnail-02.png",True)
-    build_video(video/"gameplay-concept.mp4")
+    final_video = video/"gameplay-concept.mp4"
+    if final_video.exists():
+        print("Preserving existing video file:", final_video)
+    else:
+        print("No submitted video found; generating concept-animation fallback.")
+        build_video(final_video)
     pdf_store(sales/"store-page.pdf",art/"03-wide-ad.png",video/"thumbnail-01.png",art/"02-square-icon.png")
     pdf_press(sales/"press-sheet.pdf",art/"01-game-logo.png",art/"03-wide-ad.png",art/"04-character-ari-vega.png",art/"06-object-missile-pickup.png")
     make_store_html(sales/"store-page.html")
