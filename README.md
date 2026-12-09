@@ -12,8 +12,8 @@ The planning folder includes the studio identity and logo, one-page game concept
 
 **Game tagline:** Speed is only half the battle.
 
-The `02-art-and-video/` folder contains the selected visual style sheet, nine concept-art assets, three labeled game-screen mockups, a 40-second moving concept MP4, two thumbnails, a fictional store listing, and a one-page press sheet. The MP4 is an animated concept presentation, not captured gameplay.
+The `02-art-and-video/` folder contains the selected visual style sheet, nine concept-art assets, three labeled game-screen mockups, an earlier concept MP4, a final creator-made Studio 02 advertisement hosted on Google Drive, two thumbnails, a fictional store listing, and a one-page press sheet. The final advertisement is linked and embedded in the Studio 02 README and HTML store-page concept; the earlier MP4 is retained separately.
 
-The `03-business-and-release/` folder contains the fictional team/schedule, estimated budget and pricing analysis, four ads, a priced store-page concept, release drafts, and player-support/privacy kit. Its 18-second ad is a cut from the labeled concept animation. No money is spent, accounts are not opened, and no messages or posts are sent.
+The `03-business-and-release/` folder contains the fictional team/schedule, estimated budget and pricing analysis, four ads, a priced store-page concept, release drafts, and player-support/privacy kit. Its 18-second ad is a cut from the earlier labeled concept animation. No money is spent, accounts are not opened, and no messages or posts are sent.
 
 The repository contains planning and presentation material, not a playable game build.
