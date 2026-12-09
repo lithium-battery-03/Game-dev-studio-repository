@@ -3,7 +3,7 @@
 **Total duration:** 40 seconds · **Format:** 16:9 MP4 · **Shots:** 5 × 8 seconds  
 **Continuity lock for every shot:** same red #04 player car, same blue #18 rival, Apex Night Circuit, realistic-looking open-wheel silhouettes, navy/red/white/cyan/amber palette, third-person chase camera, same compact top HUD. Keep effects non-graphic.
 
-> The delivered MP4 is an animated concept-art sequence rendered from original artwork because no text-to-video generator is connected in this workspace. It is not captured gameplay and it is not a playable build.
+> The submitted MP4 is a creator-edited racing concept montage. It is not captured Formula Zero gameplay and it is not a playable build. The disclaimer is kept visible throughout.
 
 ## Shot 1 — Lights out (0:00–0:08)
 **Action:** Start lights change from red to green; the red player car launches from the grid.  
